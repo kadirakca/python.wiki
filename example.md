@@ -1,4 +1,4 @@
-`
+```
 # generate random integer values
 import random
 
@@ -37,4 +37,4 @@ kupon = [
 
 for item in kupon:
   print (item)
-`
+```
