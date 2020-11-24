@@ -1,3 +1,4 @@
+```
 # input1 kendi oranlarım
 1;100;0;0  
 2;60;30;10  
@@ -41,3 +42,4 @@
 28; supriz oranı
 -7; minimum 10** nesine carpim degeri
 -6; maximum 10** nesine carpim degeri
+```
