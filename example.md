@@ -39,6 +39,7 @@ for item in kupon:
   print (item)
 ```
 
+```
 predictions = [
   [40,30,60],
   [40,30,60],
@@ -55,3 +56,4 @@ predictions = [
   [40,30,60]
 ]
   
+```
